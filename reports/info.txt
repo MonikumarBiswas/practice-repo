@@ -1,0 +1,29 @@
+========== SYSTEM REPORT ==========
+ old  report 
+Today is: Tue Dec  1 01:12:46 PM +06 2026
+User Name :
+monikumar
+Working Directory: 
+/home/monikumar/linuxtutorial/linux-system-toolkit/reports
+Available Directories: 
+info.txt
+systemReport.bash
+Available File Permissions: 
+total 8
+-rw-rw-r-- 1 monikumar monikumar 273 Dec  1 13:12 info.txt
+-rw-rw-r-- 1 monikumar monikumar 455 Dec  1 13:12 systemReport.bash
+Running Processes: 
+root         375  0.0  0.1  67624 19520 ?        S<s  11:52   0:01 /usr/lib/systemd/systemd-journald
+root         417  0.0  0.0  31092  8904 ?        Ss   11:52   0:01 /usr/lib/systemd/systemd-udevd
+systemd+     873  0.0  0.0  17748  7852 ?        Ss   11:52   0:02 /usr/lib/systemd/systemd-oomd
+systemd+     874  0.0  0.0  21620 13232 ?        Ss   11:52   0:00 /usr/lib/systemd/systemd-resolved
+systemd+     875  0.0  0.0  91068  8052 ?        Ssl  11:52   0:00 /usr/lib/systemd/systemd-timesyncd
+message+    1292  0.0  0.0  12380  7744 ?        Ss   11:52   0:03 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+gnome-r+    1295  0.0  0.1 717852 17032 ?        Ssl  11:52   0:00 /usr/libexec/gnome-remote-desktop-daemon --system
+root        1323  0.0  0.0  18220  9484 ?        Ss   11:52   0:00 /usr/lib/systemd/systemd-logind
+root        1324  0.0  0.0 424924 10680 ?        Ssl  11:52   0:02 /usr/sbin/thermald --systemd --dbus-enable --adaptive
+monikum+    2708  0.0  0.0  21504 13084 ?        Ss   11:55   0:01 /usr/lib/systemd/systemd --user
+monikum+    2746  0.0  0.0  10804  6512 ?        Ss   11:55   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+monikum+    2969  0.0  0.1 520544 18256 ?        Ssl  11:55   0:00 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+monikum+   15565  0.0  0.0   9952  3708 pts/0    S+   13:12   0:00 bash systemReport.bash
+monikum+   15571  0.0  0.0   9156  2316 pts/0    S+   13:12   0:00 grep system
